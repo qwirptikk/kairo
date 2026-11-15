@@ -1,0 +1,21 @@
+# Шаблон конфига KAIRO.
+# Скопируй в ~/.config/kairo/config.toml и поправь пути под себя:
+#   mkdir -p ~/.config/kairo && cp config.example.toml ~/.config/kairo/config.toml
+# Всё, что не указано, берётся из значений по умолчанию.
+
+[assistant]
+name = "KAIRO"
+
+[llm]
+# KAIRO сам запускает llama-server с этой моделью.
+start_server = true
+server_path = "~/kairo/third_party/llama.cpp/build/bin/llama-server"
+model_path = "~/kairo/models/qwen3.5-4b-q4_k_m.gguf"
+
+host = "127.0.0.1"
+port = 8088
+threads = 4          # по числу физических ядер
+ctx_size = 8192      # размер контекста в токенах
+temperature = 0.6
+max_tokens = 400     # предел длины одного ответа
+startup_timeout = 120

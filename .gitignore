@@ -27,3 +27,4 @@ logs/
 .DS_Store
 bench/audio/
 bench/tts_out/
+*.egg-info/
