@@ -1,0 +1,27 @@
+# Сторонний код и модели
+third_party/
+models/
+*.gguf
+*.onnx
+*.bin
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Данные и секреты (хранятся вне репозитория)
+data/
+logs/
+*.db
+*.sqlite3
+*.log
+.env
+*.local.toml
+
+# IDE и системный мусор
+.idea/
+.vscode/
+.DS_Store
